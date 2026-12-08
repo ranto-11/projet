@@ -1,0 +1,56 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f2f2f2;
+    padding: 30px 15px;
+}
+
+
+h2 {
+    text-align: center;
+    color: #aae81be7;
+    margin-bottom: 20px;
+     font-size: 28px; 
+}
+
+.diplome {
+    width: 600px;
+    max-width: 100%;
+    margin: 0 auto;
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    
+}
+
+.diplome ul {
+    list-style: none;
+}
+
+
+.diplome li {
+    border-left: 4px solid #aae81be7;
+    padding-left: 15px;
+    margin-bottom: 20px;
+}
+
+.diplome p {
+    font-size: 20px;
+}
+
+.lien {
+    display: block;
+    width: 120px;
+    margin: 25px auto ;
+    background-color: #aae81be7;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 5px;
+}
+
