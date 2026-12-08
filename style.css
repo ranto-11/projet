@@ -166,6 +166,22 @@ html{
 }
 
 @media (max-width: 600px) {
-  header, .container { justify-content: center; text-align: center; flex-direction: column; }
-  nav { justify-content: center; }
+  header, .container { 
+      justify-content: center;
+      text-align: center;
+      flex-direction: column;
+  }
+  nav { 
+      justify-content: center;
+  }
+    footer{
+    padding: 20px 15px;
+    
+  }
+  .foot{
+    flex-direction: column;
+  }
+  .lien{
+    justify-content: center;
+  }
 }
